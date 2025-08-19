@@ -43,3 +43,4 @@ best_model = grid.best_estimator_
 
 
 joblib.dump(best_model, "models/my_model.pkl")
+print("model kaydedildi")
