@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Pycache dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code ayarları
+.vscode/
+
+# İşletim sistemi geçici dosyaları
+.DS_Store
+Thumbs.db
+
+# Modeller ve büyük dosyalar
+models/
+*.h5
+*.pkl
+*.joblib
+
+# Veri
+data/
