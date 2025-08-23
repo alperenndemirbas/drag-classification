@@ -29,4 +29,11 @@ x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.3, random_
 
 my_model = joblib.load("models/my_model.pkl")
 
-print(my_model.predict(x_test))
+y_pred = my_model.predict(x_test)
+print("pred: ", y_pred)
+
+cr = classification_report(y_test, y_pred)
+cm = confusion_matrix(y_test, y_pred)
+
+print("Test Seti Classification Report:\n", cr)
+print("Confusion Matrix:\n", cm)
